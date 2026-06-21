@@ -1,0 +1,20 @@
+{
+  "name": "gold-rush-a-diggers-tale",
+  "version": "0.1.0",
+  "description": "Gold Rush: A Digger's Tale — an educational browser game about the 1850s Victorian gold rush.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "smoke": "node smoke-test.mjs"
+  },
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.61.0",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2"
+  }
+}

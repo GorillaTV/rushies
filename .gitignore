@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# Stray design/source artwork kept locally, not part of the app
+src_design_26.png
